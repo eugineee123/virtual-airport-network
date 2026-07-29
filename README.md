@@ -257,6 +257,6 @@ Ping · 서비스 접속 · Match Count로 재검증
 
 ### Network Engineering Portfolio Project
 
-**Designed · Configured · Validated · Documented by 초코**
+**Designed · Configured · Validated · Documented by 남유진**
 
 </div>
