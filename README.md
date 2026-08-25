@@ -1,9 +1,5 @@
-# 🔗 프로젝트 PDF 보고서
-
 <div align="center">
-
-[![Canva PDF](https://img.shields.io/badge/Canva-가상%20공항%20네트워크%20인프라%20구축%20및%20설계%20보고서-00C4CC)](캔바_링크)
-
+    
 # ✈️ Virtual Airport Network Infrastructure
 
 ### 가상 공항 사내 네트워크 인프라 설계 및 구축
