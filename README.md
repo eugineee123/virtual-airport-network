@@ -252,6 +252,9 @@ Ping · 서비스 접속 · Match Count로 재검증
 
 > **“트러블슈팅을 거치며 깊어진 네트워크 메커니즘의 이해”**
 
+---
+
+## 🔗 프로젝트 시연 영상 : https://drive.google.com/drive/folders/1U2XArdSWpiOovLFuXFlbTL6Dgmje_J0g?usp=drive_link
 
 <div align="center">
 
