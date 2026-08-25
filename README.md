@@ -254,7 +254,9 @@ Ping · 서비스 접속 · Match Count로 재검증
 
 ---
 
-## 🔗 프로젝트 시연 영상 : https://drive.google.com/drive/folders/1U2XArdSWpiOovLFuXFlbTL6Dgmje_J0g?usp=drive_link
+## 🔗 프로젝트 시연 영상 
+
+[![Google Drive](https://img.shields.io/badge/Google%20Drive-프로젝트%20시연%20영상-4285F4?logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1U2XArdSWpiOovLFuXFlbTL6Dgmje_J0g?usp=drive_link)
 
 <div align="center">
 
