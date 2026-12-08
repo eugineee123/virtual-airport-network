@@ -372,9 +372,7 @@ flowchart TD
 
 **남유진 (Nam Yujin)**
 
-- NIPA-CISCO 네트워크 엔터프라이즈 자동화 과정
 - GitHub: [eugineee123](https://github.com/eugineee123)
 - Email: 2171030namyujin@gmail.com
-
 
 ---
