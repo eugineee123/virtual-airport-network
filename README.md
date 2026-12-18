@@ -53,7 +53,7 @@
 
 ### Network Services
 
-`DHCP` `DNS` `HTTP` `FTP` `SMTP` `POP3` `NAT` `PAT` `Port Forwarding`
+`DHCP` `DNS` `HTTP` `FTP` `SMTP` `POP3`
 
 ### Security & Management
 
