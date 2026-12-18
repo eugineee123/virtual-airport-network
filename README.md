@@ -265,6 +265,5 @@ flowchart TD
 **남유진 (Nam Yujin)**
 
 - GitHub: [eugineee123](https://github.com/eugineee123)
-- Email: 2171030namyujin@gmail.com
 
 ---
